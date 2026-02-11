@@ -1,0 +1,145 @@
+🧠 Core Programming Language
+
+Python
+
+Entire application logic
+
+Image processing pipeline
+
+GUI behavior
+
+Model inference
+
+🖼 GUI (User Interface)
+
+PySide6 (Qt for Python)
+
+Desktop application framework
+
+Drag & Drop support
+
+Buttons, layouts, popups
+
+Custom pink anime theme using QSS (Qt Style Sheets)
+
+🎨 UI Styling
+
+QSS (Qt Style Sheets)
+
+Custom pink anime theme
+
+Rounded cards
+
+Button styling
+
+QR popup styling
+
+🤖 AI Background Removal
+
+U2Net Deep Learning Model (ONNX format)
+
+Pre-trained neural network for segmentation
+
+Runs fully offline
+
+No internet needed on any PC
+
+ONNX Runtime
+
+Executes the AI model
+
+CPU-only inference (no GPU dependency)
+
+🖼 Image Processing
+
+OpenCV (opencv-python-headless)
+
+Image resizing
+
+Preprocessing for AI model
+
+Mask post-processing
+
+NumPy
+
+Fast numerical array operations for image tensors
+
+Pillow (PIL)
+
+Final image saving (PNG with transparency / JPG with solid background)
+
+📦 App Packaging
+
+PyInstaller
+
+Converts Python app into standalone portable EXE
+
+Bundles:
+
+Python runtime
+
+ONNX model
+
+UI assets
+
+No external installs required
+
+💽 Installer Creation
+
+Inno Setup
+
+Builds compressed Windows installer
+
+Creates:
+
+Desktop shortcut
+
+Start Menu entry
+
+Uninstall option
+
+No admin rights required (per-user install)
+
+🖥 Runtime Mode
+
+CPU-only execution
+Environment variables used:
+
+QT_OPENGL=software
+
+QT_QUICK_BACKEND=software
+
+QSG_RHI_BACKEND=software
+
+ORT_DISABLE_GPU=1
+
+This guarantees:
+✔ Works on low-end PCs
+✔ No GPU drivers needed
+✔ No CUDA / DirectML dependency
+
+📁 Assets Included in App
+
+u2net.onnx → AI model
+
+theme.qss → Pink anime theme
+
+mascot.png → UI character
+
+qr.png → Startup QR popup
+
+app.ico → App icon
+
+All bundled inside EXE, so app works offline everywhere.
+
+🧩 Final Architecture Summary
+Layer	Technology
+Language	Python
+GUI Framework	PySide6 (Qt)
+Styling	QSS
+AI Model	U2Net (ONNX)
+Inference Engine	ONNX Runtime
+Image Processing	OpenCV + NumPy
+Image Saving	Pillow
+Packaging	PyInstaller
+Installer	Inno Setup

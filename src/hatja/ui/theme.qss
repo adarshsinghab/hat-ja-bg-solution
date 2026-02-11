@@ -1,0 +1,95 @@
+/* Hat-Ja BG Solution - Anime Pink UI (CPU friendly) */
+
+QWidget {
+  font-family: Segoe UI;
+  font-size: 11pt;
+  background: #fff6fb;
+  color: #2b2b2b;
+}
+
+QFrame#Card {
+  background: #ffffff;
+  border: 1px solid #ffd3e6;
+  border-radius: 16px;
+}
+
+QLabel#Title {
+  font-size: 20pt;
+  font-weight: 900;
+  color: #ff4f9a;
+}
+
+QLabel#SubTitle {
+  color: #6b6b6b;
+}
+
+QLabel#DropZone {
+  background: #fff0f7;
+  border: 2px dashed #ff9ac7;
+  border-radius: 16px;
+  padding: 16px;
+  color: #ff4f9a;
+  font-weight: 800;
+}
+
+QLabel#QRTitle {
+  font-size: 16pt;
+  font-weight: 900;
+  color: #ff4f9a;
+}
+
+QLabel#QRLine1 {
+  font-size: 12pt;
+  font-weight: 800;
+  color: #ff4f9a;
+}
+
+QLabel#QRLine2 {
+  font-size: 12pt;
+  font-weight: 700;
+  color: #6b6b6b;
+}
+
+QPushButton {
+  background: #ff6bb0;
+  border: 0px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 800;
+}
+
+QPushButton:hover { background: #ff4f9a; }
+QPushButton:disabled { background: #ffc2dc; color: #ffffff; }
+
+QPushButton#Secondary {
+  background: #ffffff;
+  color: #ff4f9a;
+  border: 1px solid #ffd3e6;
+}
+QPushButton#Secondary:hover { background: #fff0f7; }
+
+QLineEdit {
+  background: #ffffff;
+  border: 1px solid #ffd3e6;
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+
+QProgressBar {
+  background: #ffffff;
+  border: 1px solid #ffd3e6;
+  border-radius: 10px;
+  text-align: center;
+}
+QProgressBar::chunk {
+  background: #ff6bb0;
+  border-radius: 10px;
+}
+
+QListWidget {
+  background: #ffffff;
+  border: 1px solid #ffd3e6;
+  border-radius: 14px;
+  padding: 6px;
+}
